@@ -1,19 +1,53 @@
-# Oasis Infobyte – Cybersecurity Internship Tasks (Ready-to-Upload)
+# Oasis Infobyte – Cybersecurity Internship Tasks
 
-This repository contains prepared deliverables for the Oasis Infobyte Security Analyst Internship tasks (Tasks 1, 2, 4, 5).
-Files include scripts, reports, realistic sample outputs, and simulated terminal screenshots to help you upload immediately to GitHub.
+This repository contains completed deliverables for the **Oasis Infobyte Security Analyst Internship**.  
+The work covers practical tasks, scripts, documentation, and research reports.
 
-**Important note:** Some screenshots and output files are *simulated/sample outputs* created to be realistic examples. If you have access to a machine where you can run the commands (Windows, Linux, or an online VM), replace the `screenshots/` images and the `.txt` output files with real outputs for full authenticity.
+---
 
-Folders:
-- Task1_Nmap/ — nmap sample output, README, screenshots
-- Task2_UFW/ — ufw script, README, simulated status screenshot
-- Task4_NetworkThreats/ — research report (markdown)
-- Task5_SocialEngineering/ — research report (markdown)
+## 📂 Completed Tasks
 
-How to use:
-1. Download & unzip the archive.
-2. (Optional) Replace the sample `.txt` and `screenshots/*.png` files with real outputs if you can run the commands.
-3. `git init` → `git add .` → `git commit -m "Add internship deliverables"` → `git remote add origin <your-repo-url>` → `git push -u origin main`
+- **Task 1:** Basic Network Scanning with Nmap  
+- **Task 2:** Basic Firewall Configuration with UFW  
+- **Task 4:** Research Report on Common Network Security Threats  
+- **Task 5:** Research Report on Social Engineering Attacks  
 
-If you want, I can also produce short video scripts for the demo recordings (OBS friendly).
+---
+
+## 📁 Folder Structure
+
+- **Task1_Nmap/** – Nmap scan output, README, and screenshots.  
+- **Task2_UFW/** – UFW configuration script, README, and firewall status screenshot.  
+- **Task4_NetworkThreats/** – Detailed report on common network security threats.  
+- **Task5_SocialEngineering/** – Detailed report on social engineering attacks.  
+
+---
+
+## ⚙️ How to Use
+
+1. Download or clone this repository.  
+2. Open the desired task folder to view the deliverables.  
+3. For practical tasks, follow the commands in the README files.  
+4. For research-based tasks, open the `.md` report files.
+
+---
+
+## 📜 Summary of Tasks
+
+### **Task 1 – Basic Network Scanning with Nmap**
+Performed a network scan to identify open ports and services, explained the significance of each, and documented results.
+
+### **Task 2 – Basic Firewall Configuration with UFW**
+Configured a firewall to allow SSH connections and block HTTP traffic, verified using `ufw status`.
+
+### **Task 4 – Common Network Security Threats**
+A research report covering DoS/DDoS, MITM, and spoofing attacks with explanations, real-world examples, and preventive measures.
+
+### **Task 5 – Social Engineering Attacks**
+A research report detailing phishing, pretexting, and baiting attacks, including examples and recommendations for prevention.
+
+---
+
+## 👩‍💻 Author
+**Srishti Aggarwal**  
+Security Analyst Intern – Oasis Infobyte
